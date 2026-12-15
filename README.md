@@ -75,3 +75,4 @@ Yes. Export a settings backup on the old machine, then install Snagit 2025 on th
 Snagit is a trademark of TechSmith Corporation. This page is an independent release-notes summary for Windows users and is not affiliated with or endorsed by TechSmith. Feature availability may vary by Windows build and license tier.
 
 <!-- m:1ed1b2c222 -->
+
